@@ -1,6 +1,4 @@
-# Hello, I'm Esther
-
-My full name is Athulya Bethel Vijay, and I go by Esther.
+# Athulya Bethel Vijay (Esther)
 
 ### MSc Cyber Security student at Ulster University, Belfast
 
