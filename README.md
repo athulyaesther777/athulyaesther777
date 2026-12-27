@@ -1,117 +1,54 @@
-# Athulya B Vijay  
-### Analytics Engineer | Data Analyst | Business Intelligence
+# Athulya Bethel Vijay
 
-Translating complex datasets into clear, KPI-driven insights that support strategic decision-making.
+### MSc Cyber Security student at Ulster University, Belfast
 
----
+I'm moving from data and AI into cyber security. My main interests are post-quantum cryptography, web application security and IoT security.
 
-##  Profile
-
-Computer Science graduate with a strong focus on Business Analytics and data-driven problem solving.  
-
-I specialize in transforming raw, unstructured datasets into structured insights through:
-
-- Advanced SQL querying  
-- Exploratory Data Analysis (EDA)  
-- KPI development and reporting  
-- Predictive modeling and time-series forecasting  
-- Interactive dashboard creation  
-
-Currently completing the **Google Data Analytics Professional Certificate** and actively seeking a **Data Analyst / Analytics Internship in Ireland**.
+**Looking for:** a cyber security, IT support or data internship, on-site in the UK or remote. Part-time during my MSc, or full-time after September 2027.
 
 ---
 
-## 🛠️ Strategic Tech Stack
+## Security projects
 
-### Data Querying & Management
-- SQL (Joins, CTEs, Aggregations, Window Functions)  
-- SQLite  
-- Structured data transformation  
+### [Quantum-safe check](https://athulyaesther777.github.io/secure-by-curiosity/)
+A free browser tool that lists the encryption you use, shows what a quantum computer could break, and suggests what to change first. It does not scan any website, and what you type stays in your browser. Built with help from AI while learning about post-quantum cryptography.
 
-### Statistical & Analytical Tools
-- Python (Pandas, NumPy, Scikit-learn)  
-- Excel (Pivot Tables, Lookup Functions)  
-- Data Cleaning & Feature Engineering  
+[Try it](https://athulyaesther777.github.io/secure-by-curiosity/) · [Code](https://github.com/athulyaesther777/secure-by-curiosity)
 
-### Business Intelligence & Visualization
-- Power BI (Basic Reporting)  
-- Streamlit (Interactive Dashboards)  
-- Plotly, Seaborn, Matplotlib  
+### Web application penetration test (MSc team project)
+Tested DVWA in an isolated lab. I led the Cross-Site Scripting work (reflected, stored and DOM-based) and set out fixes based on OWASP guidance.
 
-### Predictive & Time-Series Analytics
-- ARIMA  
-- Prophet  
-- LSTM  
-- Regression & Classification Models  
+### Ripple20 vulnerability analysis (MSc report)
+Analysed CISA advisory ICSA-20-168-01, covering 19 vulnerabilities in the Treck TCP/IP stack, and their effect on smart-building devices.
 
 ---
 
-## 🚀 High-Impact Analytics Projects
+## Data and AI projects
 
-### 🏨 Strategic Hotel Booking Analysis  
-Analyzed 100k+ booking records to identify cancellation drivers and seasonal revenue patterns.
-
-**Impact:**
-- Designed KPI framework for dynamic pricing insights  
-- Identified peak demand and operational inefficiencies  
-- Delivered structured business recommendations  
-
-**Tech:** SQL-style transformations, Python EDA, KPI modeling  
-
-Repository:  
-https://github.com/athulyaesther777/PyAI_Hub/tree/main/PyAIHubProjects/hotel-booking-data-cleaner
+- [Household energy forecasting](https://github.com/athulyaesther777/household-power-consumption-ml): time-series models with a Streamlit dashboard
+- [Hotel booking analysis](https://github.com/athulyaesther777/PyAI_Hub/tree/main/PyAIHubProjects/hotel-booking-data-cleaner): cleaning and exploring booking data in Python
+- [PyAI Hub](https://github.com/athulyaesther777/PyAI_Hub): code from my tutorials
 
 ---
 
-### ⚡ Household Energy Demand Forecasting  
-Built forecasting models to predict electricity demand spikes and long-term consumption trends.
+## Skills
 
-**Impact:**
-- Developed time-series pipeline with ARIMA & Prophet  
-- Created interactive Streamlit dashboard for real-time monitoring  
-- Evaluated performance using RMSE & MAE metrics  
+| Area | What I use |
+|---|---|
+| Security | Web application testing in a lab, OWASP Top 10, vulnerability research, technical reports |
+| Programming | Python, SQL, Git |
+| Data and AI | pandas, NumPy, scikit-learn, TensorFlow, Power BI, Tableau |
 
-**Tech:** ARIMA, Prophet, LSTM, Plotly, Streamlit  
+**Education:** MSc Cyber Security, Ulster University (2026 to 2027) · B.Tech Computer Science and Engineering, APJ Abdul Kalam Technological University (2020 to 2024)
 
-Repository:  
-https://github.com/athulyaesther777/household-power-consumption-ml
-
----
-
-### 📉 End-to-End Business Performance Pipeline  
-Designed a full analytics workflow from raw CSV data to executive-level reporting.
-
-**Impact:**
-- Analyzed 30k+ customer records  
-- Identified churn indicators and revenue drivers  
-- Automated structured business reporting  
-
-**Tech:** Python automation, SQL transformations, Business EDA  
-
-Repository:  
-https://github.com/athulyaesther777/PyAI_Hub
+**Certifications:** ISC2 Candidate · Google Data Analytics Professional Certificate
 
 ---
 
-## 🎯 Current Focus
+## Read, watch and connect
 
-- Strengthening advanced SQL and analytics case studies  
-- Building production-grade BI dashboards  
-- Deepening statistical modeling foundations  
-- Preparing for analytics roles in Ireland  
-
----
-## 📫 Connect
-
-**Professional**
-- LinkedIn: https://www.linkedin.com/in/athulya-b-vijay-b65740220 
-- Portfolio: https://athulyaesther777.github.io/portfolio_/
-- Email: athulyaestherlucky75@gmail.com  
-
-**Content & Community**
-- Instagram (PyAI Hub): https://www.instagram.com/pyaihub  
-- X (Twitter): https://x.com/athulya_esther  
-- Threads: https://www.threads.com/@pyaihub  
-- Facebook: https://www.facebook.com/share/1CPcKgBJL8/  
-- Discord Community: https://discord.gg/r2Bh7vSHQ
-
+- Newsletter: [Secure by Curiosity](https://www.linkedin.com/newsletters/secure-by-curiosity-7542708633692831745/)
+- YouTube: [PyAI Hub](https://www.youtube.com/@pyaihub)
+- LinkedIn: [athulya-b-vijay](https://www.linkedin.com/in/athulya-b-vijay-b65740220)
+- Portfolio: [athulyaesther777.github.io/portfolio_](https://athulyaesther777.github.io/portfolio_/)
+- Email: athulyaestherlucky75@gmail.com
